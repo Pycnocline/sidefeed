@@ -1,0 +1,104 @@
+name: Sync SideFeed
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - config.json
+      - 'scripts/**'
+      - 'tests/**'
+      - 'site/**'
+      - '.github/workflows/sync.yml'
+
+concurrency:
+  group: sidefeed-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    outputs:
+      publish: ${{ steps.sync.outputs.publish }}
+      failures: ${{ steps.sync.outputs.failures }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Synchronize release metadata
+        id: sync
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          python3 scripts/sync.py --failures-file "$RUNNER_TEMP/sidefeed-failures.txt"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add source.json state.json icons
+          publish=false
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(source): 同步上游应用版本" -m "更新应用元数据、下载链接与版本记录。"
+            git pull --rebase origin main
+            git push origin HEAD:main
+            publish=true
+          fi
+          if [ "$EVENT_NAME" != "schedule" ]; then
+            publish=true
+          elif ! curl --fail --silent --show-error --max-time 20 https://pycnocline.github.io/sidefeed/source.json -o "$RUNNER_TEMP/published-source.json" || ! cmp -s source.json "$RUNNER_TEMP/published-source.json"; then
+            publish=true
+          fi
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+          if [ -s "$RUNNER_TEMP/sidefeed-failures.txt" ]; then
+            echo "failures=true" >> "$GITHUB_OUTPUT"
+            {
+              echo "### 上游同步异常（保留已知版本）"
+              echo '~~~'
+              cat "$RUNNER_TEMP/sidefeed-failures.txt"
+              echo '~~~'
+            } >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "failures=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Prepare public site
+        if: steps.sync.outputs.publish == 'true'
+        run: |
+          mkdir -p .publish
+          cp -R site/. .publish/
+          cp source.json .publish/
+          cp -R icons .publish/
+      - name: Upload Pages artifact
+        if: steps.sync.outputs.publish == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .publish
+  deploy:
+    needs: sync
+    if: needs.sync.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy SideFeed
+        uses: actions/deploy-pages@v4
+        id: deployment
+  report:
+    needs: [sync, deploy]
+    if: always() && needs.sync.outputs.failures == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "Some upstream apps could not be synchronized. See the sync job summary."
+          exit 1

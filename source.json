@@ -1,0 +1,11 @@
+{
+  "name": "SideFeed",
+  "identifier": "io.github.pycnocline.sidefeed",
+  "subtitle": "GitHub Releases 应用聚合源",
+  "description": "自动索引第三方项目公开发布的 IPA，下载链接均指向上游原始 Release。",
+  "website": "https://github.com/Pycnocline/sidefeed",
+  "iconURL": "https://pycnocline.github.io/sidefeed/icons/sidefeed.png",
+  "tintColor": "#3678E8",
+  "apps": [],
+  "news": []
+}
