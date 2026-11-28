@@ -1,0 +1,12 @@
+{
+  "include": [
+    "src"
+  ],
+  "density": "comfortable",
+  "rules": {
+    "layer": "error",
+    "raw-control": "error",
+    "app-style": "error",
+    "role-bypass": "error"
+  }
+}

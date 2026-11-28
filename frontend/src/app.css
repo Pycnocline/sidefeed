@@ -1,0 +1,14 @@
+@layer ui.tokens, ui.base, ui.app, ui.components;
+@layer ui.app {
+  #root { height: 100dvh; }
+  .feed-content { display: flex; flex-direction: column; gap: var(--s-section); }
+  .feed-section { display: flex; flex-direction: column; gap: var(--s-related); }
+  .feed-heading { display: flex; align-items: center; justify-content: space-between; gap: var(--s-related); }
+  .feed-source { display: flex; flex-direction: column; gap: var(--s-related); }
+  .feed-source-address { overflow-wrap: anywhere; }
+  .feed-links { display: flex; flex-wrap: wrap; gap: var(--s-group); }
+  .feed-app-icon { width: var(--s-12); height: var(--s-12); }
+  .feed-mark { width: var(--s-8); height: var(--s-8); }
+  .feed-details { display: flex; flex-direction: column; gap: var(--s-group); }
+  .feed-details-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-group); }
+}

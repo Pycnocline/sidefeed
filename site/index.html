@@ -1,45 +1,14 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-neutral="slate" data-accent="blue" data-density="comfortable">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SideFeed</title>
-<meta name="description" content="自动同步 GitHub Releases 的 iOS 应用聚合源">
-<style>
-:root{color-scheme:light dark;font:16px system-ui,-apple-system,sans-serif;--accent:#3678e8;--line:color-mix(in srgb,currentColor 14%,transparent)}
-body{margin:0;background:Canvas;color:CanvasText}main{max-width:720px;margin:auto;padding:48px 24px 64px}header{display:flex;gap:16px;align-items:center;margin-bottom:24px}header img{width:60px;height:60px;border-radius:15px}h1{font-size:2rem;margin:0}p{line-height:1.6;margin:8px 0}header p,.muted{opacity:.68;font-size:.9rem}.source{padding:16px;border:1px solid var(--line);border-radius:16px}code{display:block;overflow-wrap:anywhere;line-height:1.5;font-size:.9rem}.buttons{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}button,.button{font:inherit;font-size:.9rem;border-radius:9px;border:1px solid var(--line);padding:10px 14px;background:transparent;color:inherit;text-decoration:none;cursor:pointer}.primary{background:var(--accent);color:white;border-color:transparent}h2{font-size:1.2rem;margin:32px 0 8px}article{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}article img{width:52px;height:52px;border-radius:12px;background:color-mix(in srgb,currentColor 6%,transparent)}article div{flex:1;min-width:0}article h3{font-size:1rem;margin:0}article p{font-size:.85rem;margin:4px 0;overflow-wrap:anywhere;opacity:.75}a{color:var(--accent)}footer{margin-top:32px;font-size:.85rem;line-height:1.6;opacity:.7}button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="SideFeed — 自动同步 GitHub Releases 的 iOS IPA 聚合源">
+<title>SideFeed · IPA 聚合源</title>
+  <script type="module" crossorigin src="./assets/index-CY0X9dYr.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DVFbYVLT.css">
 </head>
-<body><main>
-<header><img src="icons/sidefeed.png" alt=""><div><h1>SideFeed</h1><p>GitHub Releases 应用聚合源</p></div></header>
-<section class="source" aria-label="订阅软件源">
-<code id="url">https://pycnocline.github.io/sidefeed/source.json</code>
-<div class="buttons"><button id="copy" class="primary">复制源地址</button><a class="button" id="side">SideStore</a><a class="button" id="live">LiveContainer</a><a class="button" id="alt">AltStore</a></div>
-</section>
-<h2>收录应用</h2><div id="apps" aria-live="polite">正在加载…</div>
-<footer>SideFeed 仅索引第三方项目公开发布的 IPA，不托管安装包。应用及其更新由各上游作者维护。<br><a href="https://github.com/Pycnocline/sidefeed">GitHub</a> · <a href="source.json">软件源 JSON</a></footer>
-</main>
-<script>
-const url=new URL("source.json",location.href).href;
-document.getElementById("url").textContent=url;
-for(const [id,scheme] of [["side","sidestore"],["live","livecontainer"],["alt","altstore"]]){
-  document.getElementById(id).href=scheme+"://source?url="+encodeURIComponent(url);
-}
-document.getElementById("copy").addEventListener("click",async(e)=>{
-  try{await navigator.clipboard.writeText(url);e.target.textContent="已复制";}
-  catch{e.target.textContent="请手动复制源地址";}
-});
-const list=document.getElementById("apps");
-fetch("source.json").then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>{
-  list.replaceChildren();
-  if(!data.apps.length){list.textContent="尚未收录应用。";list.className="muted";return;}
-  for(const app of data.apps){
-    const row=document.createElement("article");
-    const img=document.createElement("img");img.src=app.iconURL;img.alt="";
-    const div=document.createElement("div"),name=document.createElement("h3"),meta=document.createElement("p");
-    name.textContent=app.name;meta.textContent=app.developerName+" · "+app.versions[0].version+" ("+app.versions[0].buildVersion+")";
-    div.append(name,meta);row.append(img,div);
-    const link=document.createElement("a");link.href=app.website;link.textContent="上游";row.append(link);list.append(row);
-  }
-}).catch(()=>{list.textContent="无法加载软件源，请稍后刷新。"});
-</script></body></html>
+<body>
+<div id="root"></div>
+</body>
+</html>

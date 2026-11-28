@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 .publish/
+
+frontend/node_modules/
+frontend/src/ui/

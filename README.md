@@ -1,6 +1,6 @@
 # SideFeed
 
-自动同步第三方 GitHub Releases 的 iOS 应用聚合源，兼容 AltStore Classic、SideStore 和 LiveContainer 的 AltStore 源格式。
+自动同步第三方 GitHub Releases 的 iOS IPA 聚合源，兼容 AltStore Classic、SideStore 和 LiveContainer 的 AltStore 源格式。
 
 **订阅地址：** `https://pycnocline.github.io/sidefeed/source.json`
 
@@ -40,6 +40,21 @@ python3 scripts/sync.py
 ```
 
 `source.json`、`state.json` 及生成图标由脚本维护；应用清单只需修改 `config.json`。不上传或重新分发 IPA，也不提供签名服务。
+
+## 前端维护
+
+前端使用 React 与项目共用的 Pycnocline UI v0.6.4（锁定具体 Git 提交）。依赖通过授权的开发环境安装，使用设计系统自带的 Screen、List、Notice、Toast、Skeleton 等组件与设计令牌。
+
+```sh
+cd frontend
+npm ci
+npm run lint
+npm run build
+npx playwright install chromium
+npm run test:ui
+```
+
+如果开发机已有 Chromium，可通过 `CHROMIUM_PATH` 指定浏览器可执行文件。构建后的 `site/` 是 GitHub Pages 所需的静态发布资源，随前端源码更新一起提交。私有 UI 仓库的源码与开发依赖不进入 SideFeed；公开同步工作流只使用已构建的站点，不需要私有仓库凭据。应用清单与版本更新由 Python 同步脚本维护，不需要重新构建前端。
 
 ## 兼容性
 

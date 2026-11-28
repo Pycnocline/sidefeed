@@ -2,13 +2,31 @@
   "source": {
     "name": "SideFeed",
     "identifier": "io.github.pycnocline.sidefeed",
-    "subtitle": "GitHub Releases 应用聚合源",
-    "description": "自动索引第三方项目公开发布的 IPA，下载链接均指向上游原始 Release。",
+    "subtitle": "iOS IPA 聚合源",
+    "description": "自动索引第三方 GitHub Releases 发布的 IPA，每 30 分钟同步。安装包由上游项目直接提供。",
     "website": "https://github.com/Pycnocline/sidefeed",
     "baseURL": "https://pycnocline.github.io/sidefeed/",
     "iconURL": "https://pycnocline.github.io/sidefeed/icons/sidefeed.png",
     "tintColor": "#3678E8"
   },
   "historyLimit": 5,
-  "apps": []
+  "apps": [
+    {
+      "repository": "huami1314/GestaltX",
+      "asset": "GestaltX_*.ipa",
+      "channel": "stable",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+    },
+    {
+      "repository": "herbrine8403/Amethyst-iOS-MyRemastered",
+      "asset": "*.ipa",
+      "channel": "stable"
+    },
+    {
+      "repository": "Leviidev/Henge",
+      "asset": "Henge.ipa",
+      "channel": "stable",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/Henge/main/docs/icon.png"
+    }
+  ]
 }

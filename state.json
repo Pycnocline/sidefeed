@@ -1,1 +1,216 @@
-{}
+{
+  "huami1314/gestaltx:GestaltX_*.ipa:stable": {
+    "assetIdentity": [
+      744397028,
+      "2026-11-13T16:46:07Z",
+      6774794,
+      "sha256:0621b070cafacb2f1f83fad459697d02263e513b04d77b462da333c5b0a4e708"
+    ],
+    "bundleIdentifier": "com.huami.gestultx",
+    "name": "GestaltX",
+    "icon": null,
+    "versions": [
+      {
+        "version": "1.1.1",
+        "buildVersion": "11140102",
+        "minOSVersion": "26.0",
+        "_permissions": {
+          "entitlements": [
+            "com.apple.security.application-groups"
+          ],
+          "privacy": {
+            "NSLocalNetworkUsageDescription": "GestaltX pairs with this device over the local network to read which app plays each notification sound. Capture only runs when you start it.",
+            "NSPhotoLibraryAddUsageDescription": "Save launch images to your photo library."
+          }
+        },
+        "date": "2026-11-13T16:46:05Z",
+        "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the app data container.\n\n### Fixed\n\n- Fix pairing failure in side-loaded release builds.\n- Add the missing Face ID recovery localization strings.\n- Fix audio file selection in side-loaded builds.\n- Refresh captured sounds immediately and cache the app audio list.\n- Show LocalDevVPN guidance and stop capture when the tunnel does not connect.\n",
+        "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+        "size": 6774794,
+        "sha256": "0621b070cafacb2f1f83fad459697d02263e513b04d77b462da333c5b0a4e708"
+      }
+    ],
+    "app": {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami1314",
+      "localizedDescription": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "website": "https://github.com/huami1314/GestaltX",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "11140102",
+          "minOSVersion": "26.0",
+          "date": "2026-11-13T16:46:05Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the app data container.\n\n### Fixed\n\n- Fix pairing failure in side-loaded release builds.\n- Add the missing Face ID recovery localization strings.\n- Fix audio file selection in side-loaded builds.\n- Refresh captured sounds immediately and cache the app audio list.\n- Show LocalDevVPN guidance and stop capture when the tunnel does not connect.\n",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+          "size": 6774794,
+          "sha256": "0621b070cafacb2f1f83fad459697d02263e513b04d77b462da333c5b0a4e708"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "GestaltX pairs with this device over the local network to read which app plays each notification sound. Capture only runs when you start it.",
+          "NSPhotoLibraryAddUsageDescription": "Save launch images to your photo library."
+        }
+      },
+      "version": "1.1.1",
+      "versionDate": "2026-11-13T16:46:05Z",
+      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the app data container.\n\n### Fixed\n\n- Fix pairing failure in side-loaded release builds.\n- Add the missing Face ID recovery localization strings.\n- Fix audio file selection in side-loaded builds.\n- Refresh captured sounds immediately and cache the app audio list.\n- Show LocalDevVPN guidance and stop capture when the tunnel does not connect.\n",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+      "size": 6774794
+    }
+  },
+  "herbrine8403/amethyst-ios-myremastered:*.ipa:stable": {
+    "assetIdentity": [
+      602185633,
+      "2026-10-01T01:37:48Z",
+      244024897,
+      "sha256:4b7ef4e2f05069702157e4eb71a73bff24a2c2593c146c279513a33e691d4bae"
+    ],
+    "bundleIdentifier": "com.air-devs.air",
+    "name": "Air",
+    "icon": "43f6ee0c5638f0c9d66784db.png",
+    "versions": [
+      {
+        "version": "5.1.0",
+        "buildVersion": "5.1.0",
+        "minOSVersion": "14.0",
+        "_permissions": {
+          "entitlements": [
+            "com.apple.developer.kernel.extended-virtual-addressing",
+            "com.apple.developer.kernel.increased-memory-limit",
+            "com.apple.private.memorystatus",
+            "com.apple.private.security.container-required",
+            "get-task-allow",
+            "jb.pmap_cs.custom_trust"
+          ],
+          "privacy": {
+            "NSLocalNetworkUsageDescription": "Air uses the local network to find and communicate with AltServer and LAN servers, and to enable multiplayer connectivity via Terracotta (compatible with HMCL/FCL/ZL2).",
+            "NSMicrophoneUsageDescription": "Air uses the microphone to enable support for voice chat mods."
+          }
+        },
+        "date": "2026-10-01T01:38:02Z",
+        "localizedDescription": "# Air 5.1.0\r\n\r\n> [!NOTE]\r\n> 本次更新主要为 **Minecraft 26.3** 做了适配,并修复了 **JIT 启动闪退**等问题;\r\n> 若您在启动游戏时遇到闪退、黑屏、直接崩溃等问题，请更新至该版本。\r\n> 同时新增 **AI 助手**、启动时自动检查更新等功能。26.2 与 26.3 都可以正常使用,请悉知.\r\n\r\n## 更新内容\r\n* 新增 **AI 助手**:可以和你对话,也能帮你找资源、装模组/整合包/光影,还能读取游戏日志、分析崩溃原因 @herbrine8403\r\n* 新增 **启动时自动检查更新**:有新版本会自动提示,并显示可滚动的更新说明 @yitenchen123\r\n* 适配 **Minecraft 26.3**(SDL3 窗口/输入/呈现层):修复进入游戏黑屏、画面缩在角落、小窗显示错位、Vulkan 下帧率一直显示为 0、物品栏点不动、快捷栏按键错位等问题 @yitenchen123 @Gsjsjzhznsz @herbrine8403\r\n* 修复 **MobileGlues 渲染器在 26.3 下闪退**的深层原因 @yiyeshi0-hash\r\n* 支持 **Metal(metallum)渲染器**,可用于 Minecraft 26.2 / 26.3 @yiyeshi0-hash\r\n* 新增 **MobileGL / MobileGL-gles** 渲染器,并新增 **SimpleFPEWrapper(sfpew)** 以支持 **1.17 及以下**版本(请在设置中开启 sfpew,并在渲染器中选择 **MobileGL-gles**);同时修复 MobileGlues 在 26.3 下的闪退与黑屏 @yitenchen123\r\n* MobileGlues 内置源码升级到上游 2.0.x,着色器转换链不再互相干扰 @yitenchen123\r\n* 引入 **LWJGL 3.3.3 / 3.4.1 两套运行库**看，可按游戏版本自动选择或手动选择 @yitenchen123 @herbrine8403 \r\n* 修复 **Forge / NeoForge 直装**时的启动器被关闭、直装后闪退、模块冲突等问题 @yiyeshi0-hash @yitenchen123\r\n* 修复 OptiFine 直装、整合包导入,以及下载源和镜像相关的报错 @yitenchen123\r\n* 修复 **JIT** 相关问题:开启 JIT 后启动不再闪退(含使用外部 JIT 后启动闪退的情况),并新增 JIT 工具选择 @herbrine8403 @yiyeshi0-hash\r\n* 优化**内存占用**:自动识别大内存权限,减少后台内存回收导致的闪退 @herbrine8403 @yitenchen123\r\n* 补全简体中文缺失的文本,并同步 Crowdin @herbrine8403\r\n* 改进**构建与打包流程**:双版本运行库、复用已编译组件、构建日志更清晰 @yiyeshi0-hash @yitenchen123\r\n* 其他内容请前往 Commit 界面查看\r\n\r\n## 注意事项\r\n> [!IMPORTANT]\r\n> 若要在 Minecraft 26.3 上使用 **Vulkan**,请把渲染器选为 **Zink**,同时把渲染 API 改为 **Vulkan**。\r\n\r\n## 贡献者\r\n* @yitenchen123\r\n* @herbrine8403\r\n* @yiyeshi0-hash\r\n* @Gsjsjzhznsz\r\n\r\n**完整更新日志**: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/compare/5.0.0...5.1.0\r\n\r\n---\r\n\r\n# Air 5.1.0\r\n\r\n> [!NOTE]\r\n> This update is mainly about **Minecraft 26.3** support and fixes several issues including **JIT startup crashes**;\r\n> it also adds an **AI assistant** and an automatic update check on launch. Both 26.2 and 26.3 work fine.\r\n\r\n## Changelog\r\n* Added an **AI assistant**: chat with it, let it find and install mods / modpacks / shaders, and let it read game logs and explain crashes @herbrine8403\r\n* Added an **automatic update check on launch**: you get notified when a new version is out, with scrollable release notes @yitenchen123\r\n* Added **Minecraft 26.3** support (SDL3 window / input / presentation): fixed the black screen on entering a world, the picture stuck in a corner, having to change the resolution once to get a picture, wrong display in small windows, frame rate always showing 0 with Vulkan, resolution switching not working, the on-screen keyboard and control buttons not typing, the inventory not being clickable, and wrong hotbar keys @yitenchen123 @Gsjsjzhznsz @herbrine8403\r\n* Fixed why the **MobileGlues renderer crashed on 26.3**: a render hook mistook itself for the real implementation and kept calling itself until it crashed @yiyeshi0-hash\r\n* Added **Metal (metallum)** renderer support for Minecraft 26.2 / 26.3 @yiyeshi0-hash\r\n* Added the **MobileGL / MobileGL-gles** renderers, and **SimpleFPEWrapper (sfpew)** to support **1.17 and below** (enable sfpew in the settings and pick **MobileGL-gles** as the renderer); also fixed MobileGlues crashes and black screens on 26.3 @yitenchen123\r\n* Upgraded the built-in MobileGlues sources to upstream 2.0.x; the shader conversion chain no longer interferes with itself @yitenchen123\r\n* Added two sets of **LWJGL runtime libraries (3.3.3 / 3.4.1)**, picked automatically by game version @yitenchen123\r\n* Fixed **Forge / NeoForge direct install** issues: launcher being closed during install, crash right after install, and module conflicts @yiyeshi0-hash @yitenchen123\r\n* Fixed OptiFine direct install, modpack import, and download source / mirror errors @yitenchen123\r\n* Fixed **JIT** issues: enabling JIT (including using an external JIT) no longer crashes the launcher on start, plus a new JIT tool option @herbrine8403 @yiyeshi0-hash\r\n* Improved **memory usage**: larger memory limits are detected automatically, and crashes caused by background memory reclaim are reduced @herbrine8403 @yitenchen123\r\n* Completed missing Simplified Chinese texts and synced official translations @herbrine8403\r\n* Improved the **build and packaging process**: dual runtime libraries, reuse of already-built components, clearer build logs @yiyeshi0-hash @yitenchen123\r\n* For additional changes, please visit the Commits page\r\n\r\n## Notes\r\n> [!IMPORTANT]\r\n> To use **Vulkan** on Minecraft 26.3, select **Zink** as the renderer and switch the rendering API to **Vulkan**.\r\n\r\n## Contributors\r\n* @yitenchen123\r\n* @herbrine8403\r\n* @yiyeshi0-hash\r\n* @Gsjsjzhznsz\r\n\r\n**Full changelog**: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/compare/5.0.0...5.1.0",
+        "downloadURL": "https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/releases/download/5.1.0/Air-5.1.0.ipa",
+        "size": 244024897,
+        "sha256": "4b7ef4e2f05069702157e4eb71a73bff24a2c2593c146c279513a33e691d4bae"
+      }
+    ],
+    "app": {
+      "name": "Air",
+      "bundleIdentifier": "com.air-devs.air",
+      "developerName": "herbrine8403",
+      "localizedDescription": "一个强大的 iOS 端 Minecraft Java 版启动器，基于 Amethyst iOS 进行深度重制，为 iOS 用户提供良好的体验。",
+      "iconURL": "https://pycnocline.github.io/sidefeed/icons/43f6ee0c5638f0c9d66784db.png",
+      "website": "https://github.com/herbrine8403/Amethyst-iOS-MyRemastered",
+      "versions": [
+        {
+          "version": "5.1.0",
+          "buildVersion": "5.1.0",
+          "minOSVersion": "14.0",
+          "date": "2026-10-01T01:38:02Z",
+          "localizedDescription": "# Air 5.1.0\r\n\r\n> [!NOTE]\r\n> 本次更新主要为 **Minecraft 26.3** 做了适配,并修复了 **JIT 启动闪退**等问题;\r\n> 若您在启动游戏时遇到闪退、黑屏、直接崩溃等问题，请更新至该版本。\r\n> 同时新增 **AI 助手**、启动时自动检查更新等功能。26.2 与 26.3 都可以正常使用,请悉知.\r\n\r\n## 更新内容\r\n* 新增 **AI 助手**:可以和你对话,也能帮你找资源、装模组/整合包/光影,还能读取游戏日志、分析崩溃原因 @herbrine8403\r\n* 新增 **启动时自动检查更新**:有新版本会自动提示,并显示可滚动的更新说明 @yitenchen123\r\n* 适配 **Minecraft 26.3**(SDL3 窗口/输入/呈现层):修复进入游戏黑屏、画面缩在角落、小窗显示错位、Vulkan 下帧率一直显示为 0、物品栏点不动、快捷栏按键错位等问题 @yitenchen123 @Gsjsjzhznsz @herbrine8403\r\n* 修复 **MobileGlues 渲染器在 26.3 下闪退**的深层原因 @yiyeshi0-hash\r\n* 支持 **Metal(metallum)渲染器**,可用于 Minecraft 26.2 / 26.3 @yiyeshi0-hash\r\n* 新增 **MobileGL / MobileGL-gles** 渲染器,并新增 **SimpleFPEWrapper(sfpew)** 以支持 **1.17 及以下**版本(请在设置中开启 sfpew,并在渲染器中选择 **MobileGL-gles**);同时修复 MobileGlues 在 26.3 下的闪退与黑屏 @yitenchen123\r\n* MobileGlues 内置源码升级到上游 2.0.x,着色器转换链不再互相干扰 @yitenchen123\r\n* 引入 **LWJGL 3.3.3 / 3.4.1 两套运行库**看，可按游戏版本自动选择或手动选择 @yitenchen123 @herbrine8403 \r\n* 修复 **Forge / NeoForge 直装**时的启动器被关闭、直装后闪退、模块冲突等问题 @yiyeshi0-hash @yitenchen123\r\n* 修复 OptiFine 直装、整合包导入,以及下载源和镜像相关的报错 @yitenchen123\r\n* 修复 **JIT** 相关问题:开启 JIT 后启动不再闪退(含使用外部 JIT 后启动闪退的情况),并新增 JIT 工具选择 @herbrine8403 @yiyeshi0-hash\r\n* 优化**内存占用**:自动识别大内存权限,减少后台内存回收导致的闪退 @herbrine8403 @yitenchen123\r\n* 补全简体中文缺失的文本,并同步 Crowdin @herbrine8403\r\n* 改进**构建与打包流程**:双版本运行库、复用已编译组件、构建日志更清晰 @yiyeshi0-hash @yitenchen123\r\n* 其他内容请前往 Commit 界面查看\r\n\r\n## 注意事项\r\n> [!IMPORTANT]\r\n> 若要在 Minecraft 26.3 上使用 **Vulkan**,请把渲染器选为 **Zink**,同时把渲染 API 改为 **Vulkan**。\r\n\r\n## 贡献者\r\n* @yitenchen123\r\n* @herbrine8403\r\n* @yiyeshi0-hash\r\n* @Gsjsjzhznsz\r\n\r\n**完整更新日志**: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/compare/5.0.0...5.1.0\r\n\r\n---\r\n\r\n# Air 5.1.0\r\n\r\n> [!NOTE]\r\n> This update is mainly about **Minecraft 26.3** support and fixes several issues including **JIT startup crashes**;\r\n> it also adds an **AI assistant** and an automatic update check on launch. Both 26.2 and 26.3 work fine.\r\n\r\n## Changelog\r\n* Added an **AI assistant**: chat with it, let it find and install mods / modpacks / shaders, and let it read game logs and explain crashes @herbrine8403\r\n* Added an **automatic update check on launch**: you get notified when a new version is out, with scrollable release notes @yitenchen123\r\n* Added **Minecraft 26.3** support (SDL3 window / input / presentation): fixed the black screen on entering a world, the picture stuck in a corner, having to change the resolution once to get a picture, wrong display in small windows, frame rate always showing 0 with Vulkan, resolution switching not working, the on-screen keyboard and control buttons not typing, the inventory not being clickable, and wrong hotbar keys @yitenchen123 @Gsjsjzhznsz @herbrine8403\r\n* Fixed why the **MobileGlues renderer crashed on 26.3**: a render hook mistook itself for the real implementation and kept calling itself until it crashed @yiyeshi0-hash\r\n* Added **Metal (metallum)** renderer support for Minecraft 26.2 / 26.3 @yiyeshi0-hash\r\n* Added the **MobileGL / MobileGL-gles** renderers, and **SimpleFPEWrapper (sfpew)** to support **1.17 and below** (enable sfpew in the settings and pick **MobileGL-gles** as the renderer); also fixed MobileGlues crashes and black screens on 26.3 @yitenchen123\r\n* Upgraded the built-in MobileGlues sources to upstream 2.0.x; the shader conversion chain no longer interferes with itself @yitenchen123\r\n* Added two sets of **LWJGL runtime libraries (3.3.3 / 3.4.1)**, picked automatically by game version @yitenchen123\r\n* Fixed **Forge / NeoForge direct install** issues: launcher being closed during install, crash right after install, and module conflicts @yiyeshi0-hash @yitenchen123\r\n* Fixed OptiFine direct install, modpack import, and download source / mirror errors @yitenchen123\r\n* Fixed **JIT** issues: enabling JIT (including using an external JIT) no longer crashes the launcher on start, plus a new JIT tool option @herbrine8403 @yiyeshi0-hash\r\n* Improved **memory usage**: larger memory limits are detected automatically, and crashes caused by background memory reclaim are reduced @herbrine8403 @yitenchen123\r\n* Completed missing Simplified Chinese texts and synced official translations @herbrine8403\r\n* Improved the **build and packaging process**: dual runtime libraries, reuse of already-built components, clearer build logs @yiyeshi0-hash @yitenchen123\r\n* For additional changes, please visit the Commits page\r\n\r\n## Notes\r\n> [!IMPORTANT]\r\n> To use **Vulkan** on Minecraft 26.3, select **Zink** as the renderer and switch the rendering API to **Vulkan**.\r\n\r\n## Contributors\r\n* @yitenchen123\r\n* @herbrine8403\r\n* @yiyeshi0-hash\r\n* @Gsjsjzhznsz\r\n\r\n**Full changelog**: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/compare/5.0.0...5.1.0",
+          "downloadURL": "https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/releases/download/5.1.0/Air-5.1.0.ipa",
+          "size": 244024897,
+          "sha256": "4b7ef4e2f05069702157e4eb71a73bff24a2c2593c146c279513a33e691d4bae"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.private.memorystatus",
+          "com.apple.private.security.container-required",
+          "get-task-allow",
+          "jb.pmap_cs.custom_trust"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Air uses the local network to find and communicate with AltServer and LAN servers, and to enable multiplayer connectivity via Terracotta (compatible with HMCL/FCL/ZL2).",
+          "NSMicrophoneUsageDescription": "Air uses the microphone to enable support for voice chat mods."
+        }
+      },
+      "version": "5.1.0",
+      "versionDate": "2026-10-01T01:38:02Z",
+      "versionDescription": "# Air 5.1.0\r\n\r\n> [!NOTE]\r\n> 本次更新主要为 **Minecraft 26.3** 做了适配,并修复了 **JIT 启动闪退**等问题;\r\n> 若您在启动游戏时遇到闪退、黑屏、直接崩溃等问题，请更新至该版本。\r\n> 同时新增 **AI 助手**、启动时自动检查更新等功能。26.2 与 26.3 都可以正常使用,请悉知.\r\n\r\n## 更新内容\r\n* 新增 **AI 助手**:可以和你对话,也能帮你找资源、装模组/整合包/光影,还能读取游戏日志、分析崩溃原因 @herbrine8403\r\n* 新增 **启动时自动检查更新**:有新版本会自动提示,并显示可滚动的更新说明 @yitenchen123\r\n* 适配 **Minecraft 26.3**(SDL3 窗口/输入/呈现层):修复进入游戏黑屏、画面缩在角落、小窗显示错位、Vulkan 下帧率一直显示为 0、物品栏点不动、快捷栏按键错位等问题 @yitenchen123 @Gsjsjzhznsz @herbrine8403\r\n* 修复 **MobileGlues 渲染器在 26.3 下闪退**的深层原因 @yiyeshi0-hash\r\n* 支持 **Metal(metallum)渲染器**,可用于 Minecraft 26.2 / 26.3 @yiyeshi0-hash\r\n* 新增 **MobileGL / MobileGL-gles** 渲染器,并新增 **SimpleFPEWrapper(sfpew)** 以支持 **1.17 及以下**版本(请在设置中开启 sfpew,并在渲染器中选择 **MobileGL-gles**);同时修复 MobileGlues 在 26.3 下的闪退与黑屏 @yitenchen123\r\n* MobileGlues 内置源码升级到上游 2.0.x,着色器转换链不再互相干扰 @yitenchen123\r\n* 引入 **LWJGL 3.3.3 / 3.4.1 两套运行库**看，可按游戏版本自动选择或手动选择 @yitenchen123 @herbrine8403 \r\n* 修复 **Forge / NeoForge 直装**时的启动器被关闭、直装后闪退、模块冲突等问题 @yiyeshi0-hash @yitenchen123\r\n* 修复 OptiFine 直装、整合包导入,以及下载源和镜像相关的报错 @yitenchen123\r\n* 修复 **JIT** 相关问题:开启 JIT 后启动不再闪退(含使用外部 JIT 后启动闪退的情况),并新增 JIT 工具选择 @herbrine8403 @yiyeshi0-hash\r\n* 优化**内存占用**:自动识别大内存权限,减少后台内存回收导致的闪退 @herbrine8403 @yitenchen123\r\n* 补全简体中文缺失的文本,并同步 Crowdin @herbrine8403\r\n* 改进**构建与打包流程**:双版本运行库、复用已编译组件、构建日志更清晰 @yiyeshi0-hash @yitenchen123\r\n* 其他内容请前往 Commit 界面查看\r\n\r\n## 注意事项\r\n> [!IMPORTANT]\r\n> 若要在 Minecraft 26.3 上使用 **Vulkan**,请把渲染器选为 **Zink**,同时把渲染 API 改为 **Vulkan**。\r\n\r\n## 贡献者\r\n* @yitenchen123\r\n* @herbrine8403\r\n* @yiyeshi0-hash\r\n* @Gsjsjzhznsz\r\n\r\n**完整更新日志**: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/compare/5.0.0...5.1.0\r\n\r\n---\r\n\r\n# Air 5.1.0\r\n\r\n> [!NOTE]\r\n> This update is mainly about **Minecraft 26.3** support and fixes several issues including **JIT startup crashes**;\r\n> it also adds an **AI assistant** and an automatic update check on launch. Both 26.2 and 26.3 work fine.\r\n\r\n## Changelog\r\n* Added an **AI assistant**: chat with it, let it find and install mods / modpacks / shaders, and let it read game logs and explain crashes @herbrine8403\r\n* Added an **automatic update check on launch**: you get notified when a new version is out, with scrollable release notes @yitenchen123\r\n* Added **Minecraft 26.3** support (SDL3 window / input / presentation): fixed the black screen on entering a world, the picture stuck in a corner, having to change the resolution once to get a picture, wrong display in small windows, frame rate always showing 0 with Vulkan, resolution switching not working, the on-screen keyboard and control buttons not typing, the inventory not being clickable, and wrong hotbar keys @yitenchen123 @Gsjsjzhznsz @herbrine8403\r\n* Fixed why the **MobileGlues renderer crashed on 26.3**: a render hook mistook itself for the real implementation and kept calling itself until it crashed @yiyeshi0-hash\r\n* Added **Metal (metallum)** renderer support for Minecraft 26.2 / 26.3 @yiyeshi0-hash\r\n* Added the **MobileGL / MobileGL-gles** renderers, and **SimpleFPEWrapper (sfpew)** to support **1.17 and below** (enable sfpew in the settings and pick **MobileGL-gles** as the renderer); also fixed MobileGlues crashes and black screens on 26.3 @yitenchen123\r\n* Upgraded the built-in MobileGlues sources to upstream 2.0.x; the shader conversion chain no longer interferes with itself @yitenchen123\r\n* Added two sets of **LWJGL runtime libraries (3.3.3 / 3.4.1)**, picked automatically by game version @yitenchen123\r\n* Fixed **Forge / NeoForge direct install** issues: launcher being closed during install, crash right after install, and module conflicts @yiyeshi0-hash @yitenchen123\r\n* Fixed OptiFine direct install, modpack import, and download source / mirror errors @yitenchen123\r\n* Fixed **JIT** issues: enabling JIT (including using an external JIT) no longer crashes the launcher on start, plus a new JIT tool option @herbrine8403 @yiyeshi0-hash\r\n* Improved **memory usage**: larger memory limits are detected automatically, and crashes caused by background memory reclaim are reduced @herbrine8403 @yitenchen123\r\n* Completed missing Simplified Chinese texts and synced official translations @herbrine8403\r\n* Improved the **build and packaging process**: dual runtime libraries, reuse of already-built components, clearer build logs @yiyeshi0-hash @yitenchen123\r\n* For additional changes, please visit the Commits page\r\n\r\n## Notes\r\n> [!IMPORTANT]\r\n> To use **Vulkan** on Minecraft 26.3, select **Zink** as the renderer and switch the rendering API to **Vulkan**.\r\n\r\n## Contributors\r\n* @yitenchen123\r\n* @herbrine8403\r\n* @yiyeshi0-hash\r\n* @Gsjsjzhznsz\r\n\r\n**Full changelog**: https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/compare/5.0.0...5.1.0",
+      "downloadURL": "https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/releases/download/5.1.0/Air-5.1.0.ipa",
+      "size": 244024897
+    }
+  },
+  "leviidev/henge:Henge.ipa:stable": {
+    "assetIdentity": [
+      733420926,
+      "2026-11-10T23:53:27Z",
+      9036911,
+      "sha256:b86afa682d98cea0a628dd3ef81a5532c1635ca8c0b654d6749bc4e7dd40cd0c"
+    ],
+    "bundleIdentifier": "com.henge.app",
+    "name": "Henge",
+    "icon": null,
+    "versions": [
+      {
+        "version": "0.3.0",
+        "buildVersion": "101",
+        "minOSVersion": "17.0",
+        "_permissions": {
+          "entitlements": [
+            "com.apple.developer.kernel.extended-virtual-addressing",
+            "com.apple.developer.kernel.increased-memory-limit",
+            "dynamic-codesigning",
+            "get-task-allow"
+          ],
+          "privacy": {
+            "NSCameraUsageDescription": "Henge can use the volume buttons as the trackpad's mouse buttons. Receiving those presses needs the camera active; no video is recorded, saved or shown.",
+            "NSLocalNetworkUsageDescription": "Henge uses the local network to pair with this iPhone for JIT, without a computer."
+          }
+        },
+        "date": "2026-11-10T23:53:38Z",
+        "localizedDescription": "## What's new?\n- macOS Sonoma 14.6.1 and Ventura 13.6 in the Install tab: smaller downloads (14.1 and 12.3 GB) for devices short on storage\n- Sonoma's and Ventura's graphics drivers work with Henge, including Sonoma's moving wallpaper and video, without green bands\n- A light theme: Settings › Appearance picks System, Light or Dark (the session stays dark while a Mac runs)\n- The screen is a Magic Trackpad 2 to the Mac: macOS's own gestures, tap and hold clicks, and optional volume-button clicks (#54)\n- macOS downloads go on after Henge is closed or killed, and a trash button deletes a downloaded or partial one\n- macOS shuts down and restarts properly, and a Mac can start again without reopening Henge (#50)\n- Installs: a 10 GB Mac no longer runs the phone out of memory two thirds of the way through, the restore streams its ramdisk instead of holding two copies (#39), a second tap can't start a duplicate install (#61), and a Mac finished while the phone locked is still listed\n- JIT: tapping Turn On JIT while it's already turning on no longer leaves a second helper attached (that made the Mac 1.5-2x slower), JIT is prepared when StikDebug attaches a moment after opening Henge (#46), and the helper finds the pairing port itself when iOS reports none (#52)\n- Speed work on how the emulator handles macOS's TLB flushes and code changes, and a 1.5 GB code cache by default where the memory limit allows\n- Lighter macOS (session Details): types a Terminal command that turns off window and Dock animations, widgets, the screen saver and a moving wallpaper; plus a 30 Hz refresh option and Game Mode\n- macOS starts with its clock at zero, as on a real Mac, instead of thinking it has been running (and idle) for days\n- Web lookups go through the device's own DNS (#34)\n- Right-click works (a Control-click, #33), and a physical mouse's right and middle buttons can be swapped (#63)\n- The firmware disk reports its real size and takes large transfers (#31)\n- Henge has its own AltStore/SideStore source: https://raw.githubusercontent.com/Leviidev/Henge/main/repo.json\n\n## Confirmed Working\nmacOS Sonoma 14.6.1 - installs and runs on an iPhone 17 Pro\nmacOS Ventura 13.6 - installs, logs in and browses on an iPhone 17 Pro\nmacOS Tahoe 26.6.2 - installs and sets up on an iPhone 17 Pro\nmacOS 27.2 and Sequoia 15.6.1, as in 0.2\n\n## Known issues\n- Monterey isn't offered: it installs, but its desktop never appears.\n- Sonoma: choosing the dynamic \"Sonoma\" wallpaper can stop the screen updating; opening any app brings it back.\n- Ventura: the Calendar icon in the Dock is missing its date.\n- Emulation is still slow, mostly at login and on macOS 27.\n- iOS and iPadOS 17: the screen stays black after the Apple logo (#44). A fix is proposed in #94.\n- Safari's pages may stay blank on macOS 27 (not re-checked since 0.2).\n\n## Installation\nSideload Henge.ipa with SideStore or AltStore, or install Henge.tipa with TrollStore or TrollStore Lite. You can also add Henge's source (above) in SideStore or AltStore. Enable JIT, open the Install tab and install macOS. Needs iOS 17 or later, an A14 or M1 chip or newer, and about 43 GB free (less for Sonoma and Ventura).\n\n## Thanks\nThanks to everyone who sent fixes for this release: @not-nullptr, @liukaixiang817, @giladfr, @FlorencioJP, @hikaruright, @hazerbvisor, @kesku, @Jelly-RayTian, @akshaypainjane and @Symplicityy.\n\n## Issues\nIf any bugs / issues occur, report it to the GitHub or in my Discord Server.\n\nLinks:\nDiscord Server: https://itslevii.dev/discord\nEmail: hello@itslevii.dev",
+        "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+        "size": 9036911,
+        "sha256": "b86afa682d98cea0a628dd3ef81a5532c1635ca8c0b654d6749bc4e7dd40cd0c"
+      }
+    ],
+    "app": {
+      "name": "Henge",
+      "bundleIdentifier": "com.henge.app",
+      "developerName": "Leviidev",
+      "localizedDescription": "Emulate macOS on iOS and iPadOS",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/Henge/main/docs/icon.png",
+      "website": "https://github.com/Leviidev/Henge",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "101",
+          "minOSVersion": "17.0",
+          "date": "2026-11-10T23:53:38Z",
+          "localizedDescription": "## What's new?\n- macOS Sonoma 14.6.1 and Ventura 13.6 in the Install tab: smaller downloads (14.1 and 12.3 GB) for devices short on storage\n- Sonoma's and Ventura's graphics drivers work with Henge, including Sonoma's moving wallpaper and video, without green bands\n- A light theme: Settings › Appearance picks System, Light or Dark (the session stays dark while a Mac runs)\n- The screen is a Magic Trackpad 2 to the Mac: macOS's own gestures, tap and hold clicks, and optional volume-button clicks (#54)\n- macOS downloads go on after Henge is closed or killed, and a trash button deletes a downloaded or partial one\n- macOS shuts down and restarts properly, and a Mac can start again without reopening Henge (#50)\n- Installs: a 10 GB Mac no longer runs the phone out of memory two thirds of the way through, the restore streams its ramdisk instead of holding two copies (#39), a second tap can't start a duplicate install (#61), and a Mac finished while the phone locked is still listed\n- JIT: tapping Turn On JIT while it's already turning on no longer leaves a second helper attached (that made the Mac 1.5-2x slower), JIT is prepared when StikDebug attaches a moment after opening Henge (#46), and the helper finds the pairing port itself when iOS reports none (#52)\n- Speed work on how the emulator handles macOS's TLB flushes and code changes, and a 1.5 GB code cache by default where the memory limit allows\n- Lighter macOS (session Details): types a Terminal command that turns off window and Dock animations, widgets, the screen saver and a moving wallpaper; plus a 30 Hz refresh option and Game Mode\n- macOS starts with its clock at zero, as on a real Mac, instead of thinking it has been running (and idle) for days\n- Web lookups go through the device's own DNS (#34)\n- Right-click works (a Control-click, #33), and a physical mouse's right and middle buttons can be swapped (#63)\n- The firmware disk reports its real size and takes large transfers (#31)\n- Henge has its own AltStore/SideStore source: https://raw.githubusercontent.com/Leviidev/Henge/main/repo.json\n\n## Confirmed Working\nmacOS Sonoma 14.6.1 - installs and runs on an iPhone 17 Pro\nmacOS Ventura 13.6 - installs, logs in and browses on an iPhone 17 Pro\nmacOS Tahoe 26.6.2 - installs and sets up on an iPhone 17 Pro\nmacOS 27.2 and Sequoia 15.6.1, as in 0.2\n\n## Known issues\n- Monterey isn't offered: it installs, but its desktop never appears.\n- Sonoma: choosing the dynamic \"Sonoma\" wallpaper can stop the screen updating; opening any app brings it back.\n- Ventura: the Calendar icon in the Dock is missing its date.\n- Emulation is still slow, mostly at login and on macOS 27.\n- iOS and iPadOS 17: the screen stays black after the Apple logo (#44). A fix is proposed in #94.\n- Safari's pages may stay blank on macOS 27 (not re-checked since 0.2).\n\n## Installation\nSideload Henge.ipa with SideStore or AltStore, or install Henge.tipa with TrollStore or TrollStore Lite. You can also add Henge's source (above) in SideStore or AltStore. Enable JIT, open the Install tab and install macOS. Needs iOS 17 or later, an A14 or M1 chip or newer, and about 43 GB free (less for Sonoma and Ventura).\n\n## Thanks\nThanks to everyone who sent fixes for this release: @not-nullptr, @liukaixiang817, @giladfr, @FlorencioJP, @hikaruright, @hazerbvisor, @kesku, @Jelly-RayTian, @akshaypainjane and @Symplicityy.\n\n## Issues\nIf any bugs / issues occur, report it to the GitHub or in my Discord Server.\n\nLinks:\nDiscord Server: https://itslevii.dev/discord\nEmail: hello@itslevii.dev",
+          "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+          "size": 9036911,
+          "sha256": "b86afa682d98cea0a628dd3ef81a5532c1635ca8c0b654d6749bc4e7dd40cd0c"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "dynamic-codesigning",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Henge can use the volume buttons as the trackpad's mouse buttons. Receiving those presses needs the camera active; no video is recorded, saved or shown.",
+          "NSLocalNetworkUsageDescription": "Henge uses the local network to pair with this iPhone for JIT, without a computer."
+        }
+      },
+      "version": "0.3.0",
+      "versionDate": "2026-11-10T23:53:38Z",
+      "versionDescription": "## What's new?\n- macOS Sonoma 14.6.1 and Ventura 13.6 in the Install tab: smaller downloads (14.1 and 12.3 GB) for devices short on storage\n- Sonoma's and Ventura's graphics drivers work with Henge, including Sonoma's moving wallpaper and video, without green bands\n- A light theme: Settings › Appearance picks System, Light or Dark (the session stays dark while a Mac runs)\n- The screen is a Magic Trackpad 2 to the Mac: macOS's own gestures, tap and hold clicks, and optional volume-button clicks (#54)\n- macOS downloads go on after Henge is closed or killed, and a trash button deletes a downloaded or partial one\n- macOS shuts down and restarts properly, and a Mac can start again without reopening Henge (#50)\n- Installs: a 10 GB Mac no longer runs the phone out of memory two thirds of the way through, the restore streams its ramdisk instead of holding two copies (#39), a second tap can't start a duplicate install (#61), and a Mac finished while the phone locked is still listed\n- JIT: tapping Turn On JIT while it's already turning on no longer leaves a second helper attached (that made the Mac 1.5-2x slower), JIT is prepared when StikDebug attaches a moment after opening Henge (#46), and the helper finds the pairing port itself when iOS reports none (#52)\n- Speed work on how the emulator handles macOS's TLB flushes and code changes, and a 1.5 GB code cache by default where the memory limit allows\n- Lighter macOS (session Details): types a Terminal command that turns off window and Dock animations, widgets, the screen saver and a moving wallpaper; plus a 30 Hz refresh option and Game Mode\n- macOS starts with its clock at zero, as on a real Mac, instead of thinking it has been running (and idle) for days\n- Web lookups go through the device's own DNS (#34)\n- Right-click works (a Control-click, #33), and a physical mouse's right and middle buttons can be swapped (#63)\n- The firmware disk reports its real size and takes large transfers (#31)\n- Henge has its own AltStore/SideStore source: https://raw.githubusercontent.com/Leviidev/Henge/main/repo.json\n\n## Confirmed Working\nmacOS Sonoma 14.6.1 - installs and runs on an iPhone 17 Pro\nmacOS Ventura 13.6 - installs, logs in and browses on an iPhone 17 Pro\nmacOS Tahoe 26.6.2 - installs and sets up on an iPhone 17 Pro\nmacOS 27.2 and Sequoia 15.6.1, as in 0.2\n\n## Known issues\n- Monterey isn't offered: it installs, but its desktop never appears.\n- Sonoma: choosing the dynamic \"Sonoma\" wallpaper can stop the screen updating; opening any app brings it back.\n- Ventura: the Calendar icon in the Dock is missing its date.\n- Emulation is still slow, mostly at login and on macOS 27.\n- iOS and iPadOS 17: the screen stays black after the Apple logo (#44). A fix is proposed in #94.\n- Safari's pages may stay blank on macOS 27 (not re-checked since 0.2).\n\n## Installation\nSideload Henge.ipa with SideStore or AltStore, or install Henge.tipa with TrollStore or TrollStore Lite. You can also add Henge's source (above) in SideStore or AltStore. Enable JIT, open the Install tab and install macOS. Needs iOS 17 or later, an A14 or M1 chip or newer, and about 43 GB free (less for Sonoma and Ventura).\n\n## Thanks\nThanks to everyone who sent fixes for this release: @not-nullptr, @liukaixiang817, @giladfr, @FlorencioJP, @hikaruright, @hazerbvisor, @kesku, @Jelly-RayTian, @akshaypainjane and @Symplicityy.\n\n## Issues\nIf any bugs / issues occur, report it to the GitHub or in my Discord Server.\n\nLinks:\nDiscord Server: https://itslevii.dev/discord\nEmail: hello@itslevii.dev",
+      "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+      "size": 9036911
+    }
+  }
+}

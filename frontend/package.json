@@ -1,0 +1,32 @@
+{
+  "name": "sidefeed-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare": "ui add screen list feedback notice toast --dir src/ui",
+    "lint": "ui-lint",
+    "build": "vite build",
+    "test:ui": "node test-ui.mjs"
+  },
+  "ui": {
+    "dir": "src/ui",
+    "framework": "react"
+  },
+  "dependencies": {
+    "@zag-js/drawer": "^1.47.0",
+    "@zag-js/menu": "^1.47.0",
+    "@zag-js/radio-group": "^1.47.0",
+    "@zag-js/react": "^1.47.0",
+    "@zag-js/toast": "^1.47.0",
+    "lucide-react": "^1.71.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@pycnocline/ui": "git+https://github.com/Pycnocline/ui.git#53968e11bfc752c8e5597aeb8b68d37aba318999",
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.3.7",
+    "playwright": "^1.63.0"
+  }
+}
