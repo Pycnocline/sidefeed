@@ -28,5 +28,10 @@
       "channel": "stable",
       "iconURL": "https://raw.githubusercontent.com/Leviidev/Henge/main/docs/icon.png"
     }
+  ],
+  "mirrors": [
+    "gh-proxy.com",
+    "ghfast.top",
+    "ghproxy.net"
   ]
 }

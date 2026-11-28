@@ -256,6 +256,11 @@ def run(root):
         apps.append(app)
     result = {k: v for k, v in source.items() if k != "baseURL"}
     result.update(apps=apps, news=[])
+    if "mirrors" in config:
+        from mirrors import build_sources
+        result, direct, mirror_state = build_sources(result, load(root / "mirrors.json", {}), config["mirrors"])
+        write_json(root / "direct.json", direct)
+        write_json(root / "mirrors.json", mirror_state)
     write_json(root / "source.json", result)
     write_json(root / "state.json", states)
     active = {s.get("icon") for s in states.values()}

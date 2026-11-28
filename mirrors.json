@@ -1,0 +1,26 @@
+{
+  "c17e24d126fb8295c1896843ff48a8dbcf3d83ee25bf8980da03cb9dd0319c25": {
+    "host": "gh-proxy.com",
+    "samples": [
+      "8d5a0e17f68570e0ed418515a4fdf70089be13f2011322125257755532f14891",
+      "82816bc40633bd0417574474ad4917e0855d0caa892a4af44648b97c4d67ec0a"
+    ],
+    "verifiedAt": 1795832724
+  },
+  "903cedf94d1f33e8004a50358bb2ecc95fc980d08c67d52d62c1dfc7766ff7c3": {
+    "host": "ghfast.top",
+    "samples": [
+      "830fb01f2ea2145774c87062ed847304ca64c318f7bdbe016f73ecc96fa63954",
+      "dd1f56ffcd5f1493ac463a2003abfe5c462cb7991d0edf0c47c5a7545e1861b1"
+    ],
+    "verifiedAt": 1795832724
+  },
+  "335b24e4355ee41e252d9e5f575ebf8d3f7e216cb62ce61d720e000004e7e7dc": {
+    "host": "gh-proxy.com",
+    "samples": [
+      "56b8e0b88f41cf6ea21b8323bf14b90b846213d4f3f1fc00b30a416d763ac515",
+      "3ac943e38b5e781d0bbd222f90d9d320e84534ca75814bc5ee9b901fd5cdd051"
+    ],
+    "verifiedAt": 1795832724
+  }
+}

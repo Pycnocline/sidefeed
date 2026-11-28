@@ -10,7 +10,7 @@ const source = JSON.parse(await readFile(resolve(repo, 'source.json'), 'utf8'))
 const types = {'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.json':'application/json','.png':'image/png'}
 const server = createServer(async (req,res) => {
   const rel = new URL(req.url,'http://localhost').pathname.replace(/^\/sidefeed\//,'')
-  const file = resolve(repo, rel === 'source.json' || rel.startsWith('icons/') ? rel : 'site/'+(rel || 'index.html'))
+  const file = resolve(repo, ['source.json','direct.json'].includes(rel) || rel.startsWith('icons/') ? rel : 'site/'+(rel || 'index.html'))
   if (!file.startsWith(repo+'/')) {res.writeHead(403).end(); return}
   try {res.writeHead(200,{'Content-Type':types[extname(file)]||'application/octet-stream'}).end(await readFile(file))}
   catch {res.writeHead(404).end()}
@@ -33,6 +33,8 @@ try {
       if(source.apps.length) await page.getByRole('button',{name:new RegExp(source.apps[0].name)}).waitFor()
       await page.getByRole('button',{name:'复制源地址'}).click()
       assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),url+'source.json')
+      await page.getByRole('button',{name:/复制直连备用源/}).click()
+      assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),url+'direct.json')
       await page.getByRole('button',{name:'刷新'}).click()
       if(source.apps.length) await page.getByRole('button',{name:new RegExp(source.apps[0].name)}).waitFor()
       assert.equal(await page.locator('a[href^="livecontainer://source?url="]').count(),1)

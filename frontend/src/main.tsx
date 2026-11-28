@@ -15,6 +15,7 @@ type Version = {version: string; buildVersion: string; minOSVersion?: string; da
 type App = {name: string; bundleIdentifier: string; developerName: string; localizedDescription: string; website: string; iconURL: string; versions: Version[]}
 type Source = {name: string; apps: App[]}
 const sourceURL = new URL('source.json', window.location.href).href
+const directURL = new URL('direct.json', window.location.href).href
 const repoURL = 'https://github.com/Pycnocline/sidefeed'
 
 const density = matchMedia('(max-width: 600px)')
@@ -46,8 +47,8 @@ function SideFeed() {
   }, [])
   useEffect(() => { void load() }, [load])
 
-  async function copy() {
-    try { await navigator.clipboard.writeText(sourceURL); toast.success('已复制源地址') }
+  async function copy(url = sourceURL) {
+    try { await navigator.clipboard.writeText(url); toast.success('已复制源地址') }
     catch { toast.error('复制失败，可长按源地址手动复制') }
   }
 
@@ -57,9 +58,10 @@ function SideFeed() {
     <main className="feed-content">
       <section className="feed-section" aria-labelledby="source-title">
         <h2 id="source-title" className="ui-title-3">订阅软件源</h2>
-        <p className="ui-callout ui-secondary">聚合第三方 GitHub Releases 发布的 IPA，每 30 分钟同步。安装包直接从原项目下载。</p>
+        <p className="ui-callout ui-secondary">聚合第三方 GitHub Releases 发布的 IPA，每 30 分钟同步并检查下载线路。</p>
         <List label="订阅地址">
-          <ListRow title={<span className="feed-source-address">{sourceURL}</span>} subtitle="AltStore / SideStore / LiveContainer" wrap />
+          <ListRow title={<span className="feed-source-address">{sourceURL}</span>} subtitle="自动选择下载线路" wrap />
+          <ListRow title="复制直连备用源" subtitle="跳过第三方加速服务" action icon={<Copy aria-hidden/>} onClick={()=>void copy(directURL)} />
         </List>
         <div className="feed-links">
           <a className="ui-link" href={'sidestore://source?url='+encodeURIComponent(sourceURL)}>SideStore</a>
@@ -89,6 +91,7 @@ function SideFeed() {
                     <div><dt>发布日期</dt><dd className="ui-num">{formatDate(v.date)}</dd></div>
                     <div><dt>最低系统</dt><dd>{v.minOSVersion ? 'iOS '+v.minOSVersion : '未声明'}</dd></div>
                     <div><dt>大小</dt><dd className="ui-num">{formatSize(v.size)}</dd></div>
+                    <div><dt>下载线路</dt><dd>{new URL(v.downloadURL).hostname}</dd></div>
                   </dl>
                   <div className="feed-details-actions">
                     <a className="ui-link" href={safeURL(v.downloadURL)}>下载 IPA</a>
@@ -98,7 +101,7 @@ function SideFeed() {
             })}
           </List> : !error && <EmptyState icon={<Package aria-hidden/>} title="暂无应用" description="应用收录后将在这里显示。"/>}
       </section>
-      <footer className="ui-footnote ui-secondary">仅索引公开发布的 IPA，不重新托管安装包。<br/><a className="ui-link" href={repoURL}>项目仓库</a> · <a className="ui-link" href={sourceURL}>源 JSON</a></footer>
+      <footer className="ui-footnote ui-secondary">仅索引公开发布的 IPA，不重新托管安装包。第三方加速服务的可用性因网络而异。<br/><a className="ui-link" href={repoURL}>项目仓库</a> · <a className="ui-link" href={sourceURL}>源 JSON</a></footer>
     </main>
     <ScreenAction primary label="复制源地址" icon={<Copy aria-hidden/>} onClick={()=>void copy()}/>
     <Toaster />
