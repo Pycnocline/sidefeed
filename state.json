@@ -212,5 +212,69 @@
       "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
       "size": 9036911
     }
+  },
+  "stikdebug/stikdebug:StikDebug-*.ipa:stable": {
+    "assetIdentity": [
+      725349136,
+      "2026-11-08T22:07:37Z",
+      16924687,
+      "sha256:2f238d89ba828d41b7830e4b1bae44ee6fd04e50d3d8c0ffe15ad47bd66af170"
+    ],
+    "bundleIdentifier": "com.stik.stikdebug",
+    "name": "StikDebug",
+    "icon": null,
+    "versions": [
+      {
+        "version": "3.2.2",
+        "buildVersion": "1",
+        "minOSVersion": "17.4",
+        "_permissions": {
+          "entitlements": [],
+          "privacy": {
+            "NSLocalNetworkUsageDescription": "StikDebug needs access to devices on your local network so it can connect to the targets you add to the Device Library.",
+            "NSLocationAlwaysAndWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your JIT connection.",
+            "NSLocationWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your JIT connection."
+          }
+        },
+        "date": "2026-11-08T22:05:57Z",
+        "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
+        "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+        "size": 16924687,
+        "sha256": "2f238d89ba828d41b7830e4b1bae44ee6fd04e50d3d8c0ffe15ad47bd66af170"
+      }
+    ],
+    "app": {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "localizedDescription": "An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice.",
+      "iconURL": "https://raw.githubusercontent.com/StikDebug/StikDebug/main/assets/StikDebug.png",
+      "website": "https://github.com/StikDebug/StikDebug",
+      "versions": [
+        {
+          "version": "3.2.2",
+          "buildVersion": "1",
+          "minOSVersion": "17.4",
+          "date": "2026-11-08T22:05:57Z",
+          "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+          "size": 16924687,
+          "sha256": "2f238d89ba828d41b7830e4b1bae44ee6fd04e50d3d8c0ffe15ad47bd66af170"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "StikDebug needs access to devices on your local network so it can connect to the targets you add to the Device Library.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your JIT connection.",
+          "NSLocationWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your JIT connection."
+        }
+      },
+      "version": "3.2.2",
+      "versionDate": "2026-11-08T22:05:57Z",
+      "versionDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+      "size": 16924687
+    }
   }
 }

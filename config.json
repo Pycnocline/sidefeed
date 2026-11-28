@@ -27,6 +27,12 @@
       "asset": "Henge.ipa",
       "channel": "stable",
       "iconURL": "https://raw.githubusercontent.com/Leviidev/Henge/main/docs/icon.png"
+    },
+    {
+      "repository": "StikDebug/StikDebug",
+      "asset": "StikDebug-*.ipa",
+      "channel": "stable",
+      "iconURL": "https://raw.githubusercontent.com/StikDebug/StikDebug/main/assets/StikDebug.png"
     }
   ],
   "mirrors": [

@@ -39,6 +39,11 @@ try {
       if(source.apps.length) await page.getByRole('button',{name:new RegExp(source.apps[0].name)}).waitFor()
       assert.equal(await page.locator('a[href^="livecontainer://source?url="]').count(),1)
       assert.deepEqual(await audit(page),[])
+      const rows = page.getByRole('list',{name:'IPA 应用'})
+      if(source.apps.length) {
+        assert.equal(await rows.getByRole('button').count(), source.apps.length)
+        await page.getByText(source.apps.length+' 个',{exact:true}).waitFor()
+      }
       for(const app of source.apps){
         await page.getByRole('button',{name:new RegExp(app.name)}).click()
         await page.getByRole('link',{name:'下载 IPA'}).waitFor()
