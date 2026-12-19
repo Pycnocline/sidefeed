@@ -16,12 +16,12 @@
     "verifiedAt": 1797425459
   },
   "335b24e4355ee41e252d9e5f575ebf8d3f7e216cb62ce61d720e000004e7e7dc": {
-    "host": "ghproxy.net",
+    "host": "gh-proxy.com",
     "samples": [
       "56b8e0b88f41cf6ea21b8323bf14b90b846213d4f3f1fc00b30a416d763ac515",
       "3ac943e38b5e781d0bbd222f90d9d320e84534ca75814bc5ee9b901fd5cdd051"
     ],
-    "verifiedAt": 1797612857
+    "verifiedAt": 1797658803
   },
   "d7ebb5441bd92dbccf030c36d01614a8ef75a3f62d3bb7ade2d4895614dfec3b": {
     "host": "gh-proxy.com",
