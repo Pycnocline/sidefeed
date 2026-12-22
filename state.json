@@ -1,15 +1,34 @@
 {
   "huami1314/gestaltx:GestaltX_*.ipa:stable": {
     "assetIdentity": [
-      744397028,
-      "2026-11-13T16:46:07Z",
-      6774794,
-      "sha256:0621b070cafacb2f1f83fad459697d02263e513b04d77b462da333c5b0a4e708"
+      922966503,
+      "2026-12-22T17:32:00Z",
+      7142403,
+      "sha256:2caf0bba9ecd9a8ae87b4b58f1f985398efcf00108b3e419da47bf7068d5128a"
     ],
     "bundleIdentifier": "com.huami.gestultx",
     "name": "GestaltX",
     "icon": null,
     "versions": [
+      {
+        "version": "1.2.4",
+        "buildVersion": "12230121",
+        "minOSVersion": "26.0",
+        "_permissions": {
+          "entitlements": [
+            "com.apple.security.application-groups"
+          ],
+          "privacy": {
+            "NSLocalNetworkUsageDescription": "GestaltX pairs with this device over the local network to read which app plays each notification sound. Capture only runs when you start it.",
+            "NSPhotoLibraryAddUsageDescription": "Save launch images to your photo library."
+          }
+        },
+        "date": "2026-12-22T17:32:00Z",
+        "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.\n",
+        "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+        "size": 7142403,
+        "sha256": "2caf0bba9ecd9a8ae87b4b58f1f985398efcf00108b3e419da47bf7068d5128a"
+      },
       {
         "version": "1.1.1",
         "buildVersion": "11140102",
@@ -39,6 +58,16 @@
       "website": "https://github.com/huami1314/GestaltX",
       "versions": [
         {
+          "version": "1.2.4",
+          "buildVersion": "12230121",
+          "minOSVersion": "26.0",
+          "date": "2026-12-22T17:32:00Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.\n",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "sha256": "2caf0bba9ecd9a8ae87b4b58f1f985398efcf00108b3e419da47bf7068d5128a"
+        },
+        {
           "version": "1.1.1",
           "buildVersion": "11140102",
           "minOSVersion": "26.0",
@@ -58,11 +87,11 @@
           "NSPhotoLibraryAddUsageDescription": "Save launch images to your photo library."
         }
       },
-      "version": "1.1.1",
-      "versionDate": "2026-11-13T16:46:05Z",
-      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the app data container.\n\n### Fixed\n\n- Fix pairing failure in side-loaded release builds.\n- Add the missing Face ID recovery localization strings.\n- Fix audio file selection in side-loaded builds.\n- Refresh captured sounds immediately and cache the app audio list.\n- Show LocalDevVPN guidance and stop capture when the tunnel does not connect.\n",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-      "size": 6774794
+      "version": "1.2.4",
+      "versionDate": "2026-12-22T17:32:00Z",
+      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.\n",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+      "size": 7142403
     }
   },
   "herbrine8403/amethyst-ios-myremastered:*.ipa:stable": {
