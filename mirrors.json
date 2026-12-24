@@ -15,6 +15,14 @@
     ],
     "verifiedAt": 1798129261
   },
+  "903cedf94d1f33e8004a50358bb2ecc95fc980d08c67d52d62c1dfc7766ff7c3": {
+    "host": "gh-proxy.com",
+    "samples": [
+      "830fb01f2ea2145774c87062ed847304ca64c318f7bdbe016f73ecc96fa63954",
+      "dd1f56ffcd5f1493ac463a2003abfe5c462cb7991d0edf0c47c5a7545e1861b1"
+    ],
+    "verifiedAt": 1798147580
+  },
   "335b24e4355ee41e252d9e5f575ebf8d3f7e216cb62ce61d720e000004e7e7dc": {
     "host": "ghproxy.net",
     "samples": [
@@ -40,11 +48,11 @@
     "verifiedAt": 1797974603
   },
   "94373dd08199c78075a41c807f2994228691af855e9802b132842fe20f04a9a0": {
-    "host": "gh-proxy.com",
+    "host": "ghproxy.net",
     "samples": [
       "bbb6b6dd09b38046252941161b99955bc349ca0b7761479883b13703acd0652b",
       "b20f82aeead14976058f5a1b0ecc10d22e5e420174116d558c440ec0b949eb64"
     ],
-    "verifiedAt": 1797990058
+    "verifiedAt": 1798147580
   }
 }
