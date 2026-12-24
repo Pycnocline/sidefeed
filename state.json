@@ -53,7 +53,7 @@
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
-      "localizedDescription": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
+      "localizedDescription": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups.",
       "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "website": "https://github.com/huami1314/GestaltX",
       "versions": [
